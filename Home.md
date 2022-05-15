@@ -1,4 +1,4 @@
-## Mika's Directional
+## <img src="https://i.imgur.com/Jhj2yH9.png" width="25" height="25" alt="chickadee logo"/> Mika's Directional
 ![feather icon](https://i.imgur.com/9tXLfzR.png)Version: v1.0<br/>
 ![feather icon](https://i.imgur.com/9tXLfzR.png)Tested Minecraft versions: 1.18<br/><br/>
 Available on [Spigot](https://www.spigotmc.org/resources/102009/). Documentation can be viewed on [my website](https://mikalooloo.github.io/).
