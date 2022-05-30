@@ -1,7 +1,8 @@
 ## <img src="https://i.imgur.com/Jhj2yH9.png" width="25" height="25" alt="chickadee logo"/> Mika's Directional
 ![feather icon](https://i.imgur.com/9tXLfzR.png)Version: v1.0<br/>
 ![feather icon](https://i.imgur.com/9tXLfzR.png)Tested Minecraft versions: 1.18<br/><br/>
-Available on [Spigot](https://www.spigotmc.org/resources/102009/). Documentation can be viewed on [my website](https://mikalooloo.github.io/).
+Available on [Spigot](https://www.spigotmc.org/resources/102009/). Documentation can be viewed [here](https://mikalooloo.bitbucket.io/0/).<br /><br />
+Questions? Comments? Concerns? Check out this plugin's page on [my website](https://mikalooloo.github.io/#/minecraft/plugins/0).
 ***
 <br/>![Overview](https://i.imgur.com/SSLVjly.png)<br/><br/>
 Mika's Directional adds a customizable action bar that includes your coordinates and facing direction.
